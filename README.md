@@ -61,8 +61,8 @@
   <a href="https://www.linkedin.com/in/mahesh-ganorkar-43164a291/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://mwpf.in" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-mwpf.in-2E9EF7?style=for-the-badge&logo=google-chrome&logoColor=white" />
+  <a href="https://devoiz.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-devoiz.com-2E9EF7?style=for-the-badge&logo=google-chrome&logoColor=white" />
   </a>
   <a href="mailto:maheshganorkar102005@mail.com">
     <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" />
