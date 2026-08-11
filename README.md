@@ -13,7 +13,7 @@
 - 🔭 Currently building **Terraform + Kubernetes** projects on AWS (EKS, VPC, CI/CD)
 - 🌱 Learning production-grade DevOps: GitOps, monitoring with Prometheus/Grafana
 - 💬 Ask me about AWS, Docker, Kubernetes, Terraform, Jenkins, CI/CD
-- 🌐 Portfolio: [mwpf.in](https://mwpf.in)
+- 🌐 Portfolio: [devoiz.com](https://www.devoiz.com/)
 - ⚡ Fun fact: I also build websites for small businesses in my spare time
 
 ---
